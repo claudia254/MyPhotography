@@ -15,15 +15,16 @@ body {
 header {
   text-align: center;
   margin-bottom: 20px;
+  background-color: #222;
 }
 header h1 {
   font-size: 2.5em;
   font-weight: bold;
-  color: #222;
+  color: white;
 }
 header p {
   font-style: italic;
-  color: #555;
+  color:white;
 }
 
 main {
@@ -34,10 +35,14 @@ main {
 
 .bio {
   width: 60%;
+  height: auto;
   padding: 20px;
-  background: #fff;
+  background: #222;
   border: 2px solid #ddd;
   border-radius: 10px;
+}
+.bio h2,p {
+  color: white; 
 }
 .photos {
   width: 35%;
@@ -65,10 +70,12 @@ main {
 .design {
   margin: 30px auto;
   text-align: center;
-  background: #fff;
+  background: #222;
   padding: 20px;
   border: 2px dashed #999;
   border-radius: 12px;
+  width: 50%;
+  height: 50%;
 }
 
 .design img {
@@ -76,6 +83,9 @@ main {
   max-width: 90%;
   border-radius: 8px;
   border: 2px solid #444;
+}
+.design h2,p {
+  color: white; 
 }
 
 footer {
