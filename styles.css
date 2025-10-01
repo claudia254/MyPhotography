@@ -1,72 +1,135 @@
-body {
-  font-family: Arial, sans-serif;
+* {
   margin: 0;
-  background-color: black;
-  color:white;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: burlywood;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
 }
 
 header {
-  color: black;
   text-align: center;
-  padding: 50px;
+  margin-bottom: 20px;
 }
-
 header h1 {
-  font-size: 3em;
+  font-size: 2.5em;
   font-weight: bold;
-  color: #ddd;
+  color: #222;
 }
-header p{
-    color: #ddd;
+header p {
+  font-style: italic;
+  color: #555;
 }
 
-.gallery {
+main {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.bio {
+  width: 60%;
   padding: 20px;
-  background: black;
-}
-
-.gallery ul {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
-  list-style: none;
-  padding: 20px;
-}
-
-.gallery li {
-  overflow: hidden;
-  background: black;
-  transition: transform 0.3s;
-  height: 400px;
-  width: 400px;
-  justify-content: center;
-
-}
-
-.gallery li:hover {
-  transform: scale(1.05);
-}
-
-.gallery img {
-  width: 300px;
-  height: 300px;
-  display: block;
+  background: #fff;
+  border: 2px solid #ddd;
   border-radius: 10px;
 }
+.photos {
+  width: 35%;
+  text-align: center;
+}
+.photos h2 {
+  margin-bottom: 10px;
+}
+.photos ul {
+  list-style-type: none;
+}
+.photos img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border: 3px solid #444;
+  transition: transform 0.3s ease;
+}
+.photos img:hover {
+  transform: scale(1.05);
+  border-color: #000;
+}
 
-.about {
+.design {
+  margin: 30px auto;
+  text-align: center;
+  background: #fff;
   padding: 20px;
-  background: #121213;
-  border-top: 3px solid #333;
+  border: 2px dashed #999;
+  border-radius: 12px;
+}
+
+.design img {
+  margin-top: 15px;
+  max-width: 90%;
+  border-radius: 8px;
+  border: 2px solid #444;
 }
 
 footer {
-  background: #333;
-  color: white;
   text-align: center;
   padding: 15px;
+  background: #222;
+  color: #fff;
+  border-radius: 10px;
 }
-section.gallery img {
-    width: 80%;
-    height: 80%;
+
+footer form {
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+footer label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #ffdf00; 
+}
+
+footer textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1em;
+  resize: vertical;
+  min-height: 100px;
+  margin-bottom: 12px;
+}
+
+footer button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #ffdf00;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+footer button:hover {
+  background: #e6c900;
+  transform: scale(1.05);
 }
